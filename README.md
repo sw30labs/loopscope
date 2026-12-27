@@ -273,3 +273,7 @@ Default bind is `127.0.0.1:7788`. Change it with `loopscope.start(port=...)`.
 ## License
 
 Apache-2.0. See [LICENSE](LICENSE).
+
+## Repository profile
+
+- [View the repository profile](https://sw30labs.github.io/loopscope/profile/)
