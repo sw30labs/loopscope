@@ -24,7 +24,7 @@ Repository = "https://github.com/sw30labs/loopscope"
 Issues = "https://github.com/sw30labs/loopscope/issues"
 
 [project.optional-dependencies]
-langgraph = ["langgraph==1.3.6", "langchain-core==1.9.8"]
+langgraph = ["langgraph==1.2.25", "langchain-core==1.9.8"]
 dev = ["pytest==9.2.0"]
 
 [project.scripts]

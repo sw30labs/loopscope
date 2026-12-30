@@ -1,5 +1,5 @@
-fastapi==0.170.1
-uvicorn==0.58.0
-websockets==17.4
+fastapi==0.162.5
+uvicorn==0.54.0
+websockets==16.1.1
 # optional, only needed for the LangGraph hook and its example
 # langgraph>=0.2
